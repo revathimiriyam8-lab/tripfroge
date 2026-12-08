@@ -20,3 +20,5 @@ View your app in AI Studio: https://ai.studio/apps/be5a07d9-a72f-460a-b062-e4800
    `npm run dev`
 
 <!-- TripForge Workspace Documentation -->
+4. Build for production:
+   `npm run build`
