@@ -152,6 +152,7 @@ export function isTripPast(trip: Trip): boolean {
   return !Number.isNaN(end.getTime()) && end.getTime() < today.getTime();
 }
 
+/** Converts an amount between two currencies using workspace exchange rates. */
 export function convertCurrency(
   amount: number,
   fromCode: string,
