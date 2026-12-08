@@ -177,6 +177,7 @@ export interface TravelDocument {
   attachmentSize?: number;
 }
 
+/** Represents a sequential route stop along a trip itinerary. */
 export interface RouteStop {
   id: string;
   tripId: string;
