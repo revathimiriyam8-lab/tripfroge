@@ -2,5 +2,12 @@
   "name": "TripForge",
   "description": "A comprehensive personal travel planning and itinerary management platform with local persistence, day-by-day scheduling, budgeting, accommodations, packing templates, travel documents, offline route mapping, and exportable travel reports.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "tags": [
+    "travel",
+    "itinerary",
+    "local-first"
+  ]
 }
