@@ -1,3 +1,4 @@
+// Core TypeScript compiler configuration for TripForge
 {
   "compilerOptions": {
     "target": "ES2022",
