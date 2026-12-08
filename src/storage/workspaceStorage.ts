@@ -1,3 +1,4 @@
+/** Workspace state persistence and JSON export/import helpers. */
 import { INITIAL_WORKSPACE_STATE } from '../data/seedData';
 import {
   CurrencyRate,
