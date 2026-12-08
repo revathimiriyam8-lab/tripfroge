@@ -45,6 +45,7 @@ export function fileToDataUrl(file: File): Promise<string> {
   });
 }
 
+/** Persists a local File object into IndexedDB and returns its storage key. */
 export async function saveLocalFile(file: File): Promise<StoredFileRecord> {
   const id = `file_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
   const dataUrl = await fileToDataUrl(file);
