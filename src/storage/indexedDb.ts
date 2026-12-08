@@ -1,3 +1,4 @@
+/** Local IndexedDB media storage adapter for TripForge. */
 const DB_NAME = 'TripForgeLocalMediaDB';
 const DB_VERSION = 1;
 const STORE_NAME = 'files';
