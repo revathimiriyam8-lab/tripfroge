@@ -88,6 +88,7 @@ export interface ItineraryItem {
   transitReference?: string;
 }
 
+/** Represents a saved destination entry in the workspace. */
 export interface Destination {
   id: string;
   name: string;
