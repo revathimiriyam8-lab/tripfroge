@@ -43,3 +43,4 @@ export default defineConfig(() => {
     },
   };
 });
+// End of Vite configuration
