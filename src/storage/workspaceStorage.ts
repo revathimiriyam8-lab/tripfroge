@@ -71,6 +71,7 @@ export function exportWorkspaceJson(state: WorkspaceState, filename = 'tripforge
   URL.revokeObjectURL(url);
 }
 
+/** Exports a single trip and all of its associated records as JSON. */
 export function exportSingleTripJson(state: WorkspaceState, tripId: string): void {
   const trip = state.trips.find((t) => t.id === tripId);
   if (!trip) return;
