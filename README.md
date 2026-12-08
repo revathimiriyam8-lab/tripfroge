@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/be5a07d9-a72f-460a-b062-e4800
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+<!-- TripForge Workspace Documentation -->
