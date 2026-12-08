@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cream: #FAF6F0;
+  --color-parchment: #F2EBE0;
+  --color-paper: #FFFFFF;
+  --color-sand: #E3DACB;
+  --color-forest: #1F4E3D;
+  --color-forest-deep: #15382B;
+  --color-forest-soft: #E9F1ED;
+  --color-terracotta: #C46243;
+  --color-terracotta-deep: #A24A2E;
+  --color-terracotta-soft: #F9ECE7;
+  --color-lavender: #7D6D8F;
+  --color-lavender-soft: #EFEBF4;
+  --color-ink: #1C2420;
+  --color-ink-secondary: #4D5953;
+  --color-ink-muted: #74807A;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  input, select, textarea, button {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle warm scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2EBE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC5B4;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B5A996;
+}
+
+/* Print Stylesheet for Travel Reports & Printable Itineraries */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #111814 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
