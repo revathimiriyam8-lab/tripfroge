@@ -111,6 +111,7 @@ export async function deleteLocalFile(id: string): Promise<void> {
   }
 }
 
+/** Lists all locally stored media records from IndexedDB. */
 export async function listAllLocalFiles(): Promise<StoredFileRecord[]> {
   try {
     const db = await openMediaDb();
