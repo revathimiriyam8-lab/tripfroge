@@ -9,5 +9,6 @@
     "travel",
     "itinerary",
     "local-first"
-  ]
+  ],
+  "license": "Apache-2.0"
 }
