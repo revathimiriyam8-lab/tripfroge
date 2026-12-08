@@ -1,3 +1,4 @@
+/** Core travel domain types and module identifiers for TripForge. */
 export type ModuleId =
   | 'dashboard'
   | 'trip-builder'
