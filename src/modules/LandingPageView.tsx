@@ -1,3 +1,4 @@
+/** Editorial landing page and quick trip creation workspace entry. */
 import React, { useState } from 'react';
 import { ArrowRight, ArrowUpRight, Calendar, Compass, MapPin } from 'lucide-react';
 import { LocalMediaImage } from '../components/LocalMediaImage';
