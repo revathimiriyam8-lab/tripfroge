@@ -512,3 +512,4 @@ export function AccommodationManagerView({
     </div>
   );
 }
+// AccommodationManagerView: primary logic & state handlers [part 2/4]
