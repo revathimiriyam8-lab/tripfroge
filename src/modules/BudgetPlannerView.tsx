@@ -733,3 +733,4 @@ export function BudgetPlannerView({
   );
 }
 // BudgetPlannerView: primary logic & state handlers [part 2/6]
+// BudgetPlannerView: edge cases, helpers & integration [part 3/6]
