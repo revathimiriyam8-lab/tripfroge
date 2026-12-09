@@ -637,3 +637,4 @@ export function LandingPageView({
   );
 }
 // LandingPageView: primary logic & state handlers [part 2/5]
+// LandingPageView: edge cases, helpers & integration [part 3/5]
