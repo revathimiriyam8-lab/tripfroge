@@ -404,3 +404,4 @@ export function PackingListView({
   );
 }
 // PackingListView: primary logic & state handlers [part 2/3]
+// PackingListView: edge cases, helpers & integration [part 3/3]
