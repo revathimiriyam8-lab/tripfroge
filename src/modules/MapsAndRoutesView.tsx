@@ -712,3 +712,4 @@ export function MapsAndRoutesView({
 // MapsAndRoutesView: edge cases, helpers & integration [part 3/6]
 // MapsAndRoutesView: UI bindings & interactions [part 4/6]
 // MapsAndRoutesView: advanced features & exports [part 5/6]
+// MapsAndRoutesView: final layout & polish [part 6/6]
