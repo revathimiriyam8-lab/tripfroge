@@ -1,3 +1,4 @@
+/** Offline vector map landmasses, viewports, and city coordinate presets. */
 export interface BundledLocationPreset {
   name: string;
   region: string;
