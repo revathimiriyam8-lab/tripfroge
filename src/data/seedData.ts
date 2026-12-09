@@ -1,3 +1,4 @@
+/** Initial workspace seed dataset and bundled destination imagery. */
 import { WorkspaceState } from '../types/travel';
 
 export const BUNDLED_IMAGES = {
