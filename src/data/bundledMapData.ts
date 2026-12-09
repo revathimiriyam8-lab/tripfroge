@@ -189,3 +189,4 @@ export function calculateHaversineKm(lat1: number, lng1: number, lat2: number, l
       Math.sin(dLng / 2) ** 2;
   return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)) * 10) / 10;
 }
+// End of bundledMapData.ts [part 2/2]
