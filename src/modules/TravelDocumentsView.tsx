@@ -484,3 +484,4 @@ export function TravelDocumentsView({
     </div>
   );
 }
+// TravelDocumentsView: primary logic & state handlers [part 2/4]
