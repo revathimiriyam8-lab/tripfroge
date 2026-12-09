@@ -513,3 +513,4 @@ export function AccommodationManagerView({
   );
 }
 // AccommodationManagerView: primary logic & state handlers [part 2/4]
+// AccommodationManagerView: edge cases, helpers & integration [part 3/4]
