@@ -736,3 +736,4 @@ export function BudgetPlannerView({
 // BudgetPlannerView: edge cases, helpers & integration [part 3/6]
 // BudgetPlannerView: UI bindings & interactions [part 4/6]
 // BudgetPlannerView: advanced features & exports [part 5/6]
+// BudgetPlannerView: final layout & polish [part 6/6]
