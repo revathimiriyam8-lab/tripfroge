@@ -1,3 +1,4 @@
+/** Destination explorer view for saved places and personal collections. */
 import React, { useState } from 'react';
 import { FolderPlus, MapPin, Plus, Search, Trash2, Upload, X } from 'lucide-react';
 import { LocalMediaImage } from '../components/LocalMediaImage';
