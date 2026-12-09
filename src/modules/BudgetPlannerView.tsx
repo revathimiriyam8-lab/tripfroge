@@ -1,3 +1,4 @@
+/** Budget planner and multi-currency expense tracker workspace view. */
 import React, { useState } from 'react';
 import { ArrowRightLeft, Check, Plus, Trash2, X } from 'lucide-react';
 import {
