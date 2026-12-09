@@ -647,3 +647,4 @@ export function ItineraryPlannerView({
 }
 // ItineraryPlannerView: primary logic & state handlers [part 2/5]
 // ItineraryPlannerView: edge cases, helpers & integration [part 3/5]
+// ItineraryPlannerView: UI bindings & interactions [part 4/5]
