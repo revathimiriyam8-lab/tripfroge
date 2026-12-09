@@ -648,3 +648,4 @@ export function TripBuilderView({
     </div>
   );
 }
+// TripBuilderView: primary logic & state handlers [part 2/5]
