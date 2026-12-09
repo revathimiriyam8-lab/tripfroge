@@ -1,3 +1,4 @@
+/** Travel documents vault with local IndexedDB file attachments. */
 import React, { useState } from 'react';
 import {
   Check,
