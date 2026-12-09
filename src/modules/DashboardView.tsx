@@ -490,3 +490,4 @@ export function DashboardView({
   );
 }
 // DashboardView: primary logic & state handlers [part 2/4]
+// DashboardView: edge cases, helpers & integration [part 3/4]
