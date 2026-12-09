@@ -636,3 +636,4 @@ export function LandingPageView({
     </div>
   );
 }
+// LandingPageView: primary logic & state handlers [part 2/5]
