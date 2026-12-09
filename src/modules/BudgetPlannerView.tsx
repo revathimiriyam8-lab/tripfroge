@@ -732,3 +732,4 @@ export function BudgetPlannerView({
     </div>
   );
 }
+// BudgetPlannerView: primary logic & state handlers [part 2/6]
