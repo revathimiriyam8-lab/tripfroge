@@ -1,3 +1,4 @@
+/** Trip creation and metadata editor workspace view. */
 import React, { useEffect, useState } from 'react';
 import { Calendar, Plus, Trash2, Upload, Users, X } from 'lucide-react';
 import { LocalMediaImage } from '../components/LocalMediaImage';
