@@ -485,3 +485,4 @@ export function TravelDocumentsView({
   );
 }
 // TravelDocumentsView: primary logic & state handlers [part 2/4]
+// TravelDocumentsView: edge cases, helpers & integration [part 3/4]
