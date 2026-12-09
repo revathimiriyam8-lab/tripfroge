@@ -498,3 +498,4 @@ export function TravelReportsView({ state, trip }: TravelReportsViewProps) {
     </div>
   );
 }
+// TravelReportsView: primary logic & state handlers [part 2/4]
