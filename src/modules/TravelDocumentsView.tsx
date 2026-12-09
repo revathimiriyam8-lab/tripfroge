@@ -486,3 +486,4 @@ export function TravelDocumentsView({
 }
 // TravelDocumentsView: primary logic & state handlers [part 2/4]
 // TravelDocumentsView: edge cases, helpers & integration [part 3/4]
+// TravelDocumentsView: UI bindings & interactions [part 4/4]
