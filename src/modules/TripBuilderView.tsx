@@ -649,3 +649,4 @@ export function TripBuilderView({
   );
 }
 // TripBuilderView: primary logic & state handlers [part 2/5]
+// TripBuilderView: edge cases, helpers & integration [part 3/5]
