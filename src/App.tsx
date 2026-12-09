@@ -1,3 +1,4 @@
+/** Root TripForge application shell and workspace state coordinator. */
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
