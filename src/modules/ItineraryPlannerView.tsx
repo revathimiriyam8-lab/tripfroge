@@ -1,3 +1,4 @@
+/** Day-by-day itinerary planner with drag-and-drop timeline ordering. */
 import React, { useState } from 'react';
 import {
   ArrowDown,
