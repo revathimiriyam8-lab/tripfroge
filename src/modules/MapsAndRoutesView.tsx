@@ -711,3 +711,4 @@ export function MapsAndRoutesView({
 // MapsAndRoutesView: primary logic & state handlers [part 2/6]
 // MapsAndRoutesView: edge cases, helpers & integration [part 3/6]
 // MapsAndRoutesView: UI bindings & interactions [part 4/6]
+// MapsAndRoutesView: advanced features & exports [part 5/6]
