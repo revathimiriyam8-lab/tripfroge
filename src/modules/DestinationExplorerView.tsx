@@ -534,3 +534,4 @@ export function DestinationExplorerView({
   );
 }
 // DestinationExplorerView: primary logic & state handlers [part 2/4]
+// DestinationExplorerView: edge cases, helpers & integration [part 3/4]
