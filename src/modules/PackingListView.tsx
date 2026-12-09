@@ -1,3 +1,4 @@
+/** Packing checklist and reusable packing template manager view. */
 import React, { useState } from 'react';
 import { BookmarkPlus, CheckSquare, Plus, Square, Trash2 } from 'lucide-react';
 import { createId } from '../storage/workspaceStorage';
