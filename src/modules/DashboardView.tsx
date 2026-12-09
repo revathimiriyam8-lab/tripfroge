@@ -489,3 +489,4 @@ export function DashboardView({
     </div>
   );
 }
+// DashboardView: primary logic & state handlers [part 2/4]
