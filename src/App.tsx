@@ -821,3 +821,4 @@ export default function App() {
 // App.tsx: UI bindings & interactions [part 4/6]
 // App.tsx: advanced features & exports [part 5/6]
 // App.tsx: final layout & polish [part 6/6]
+// App.tsx: final layout & polish [part 6/6]
