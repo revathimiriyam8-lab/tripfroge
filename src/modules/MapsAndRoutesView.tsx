@@ -709,3 +709,4 @@ export function MapsAndRoutesView({
   );
 }
 // MapsAndRoutesView: primary logic & state handlers [part 2/6]
+// MapsAndRoutesView: edge cases, helpers & integration [part 3/6]
