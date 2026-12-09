@@ -1,3 +1,4 @@
+/** Application entrypoint mounting TripForge into the DOM. */
 import {createRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
