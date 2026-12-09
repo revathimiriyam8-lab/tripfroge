@@ -1,3 +1,4 @@
+/** Workspace dashboard overview showing active trips and planning metrics. */
 import { ArrowUpRight, Calendar, Compass, Plus, Users } from 'lucide-react';
 import { LocalMediaImage } from '../components/LocalMediaImage';
 import {
