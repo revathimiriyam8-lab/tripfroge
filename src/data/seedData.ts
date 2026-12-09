@@ -879,3 +879,4 @@ export const INITIAL_WORKSPACE_STATE: WorkspaceState = {
 // seedData.ts: itinerary & transit presets [part 2/6]
 // seedData.ts: destination dossiers & collections [part 3/6]
 // seedData.ts: budget targets & sample expenses [part 4/6]
+// seedData.ts: accommodations & packing templates [part 5/6]
