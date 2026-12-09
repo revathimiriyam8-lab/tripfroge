@@ -403,3 +403,4 @@ export function PackingListView({
     </div>
   );
 }
+// PackingListView: primary logic & state handlers [part 2/3]
