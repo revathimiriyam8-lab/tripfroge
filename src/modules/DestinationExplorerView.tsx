@@ -533,3 +533,4 @@ export function DestinationExplorerView({
     </div>
   );
 }
+// DestinationExplorerView: primary logic & state handlers [part 2/4]
