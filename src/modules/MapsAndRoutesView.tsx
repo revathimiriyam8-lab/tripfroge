@@ -1,3 +1,4 @@
+/** Offline SVG vector map and route leg verification workspace view. */
 import React, { useMemo, useState } from 'react';
 import {
   ArrowDown,
