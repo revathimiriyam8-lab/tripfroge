@@ -1,3 +1,4 @@
+/** Accommodation manager workspace view for lodging reservations. */
 import React, { useState } from 'react';
 import {
   Building2,
