@@ -499,3 +499,4 @@ export function TravelReportsView({ state, trip }: TravelReportsViewProps) {
   );
 }
 // TravelReportsView: primary logic & state handlers [part 2/4]
+// TravelReportsView: edge cases, helpers & integration [part 3/4]
