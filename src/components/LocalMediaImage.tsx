@@ -1,3 +1,4 @@
+/** Image component supporting bundled assets and IndexedDB media URIs. */
 import { useEffect, useState } from 'react';
 import { Compass } from 'lucide-react';
 import { getLocalFile } from '../storage/indexedDb';
