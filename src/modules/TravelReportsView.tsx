@@ -1,3 +1,4 @@
+/** Printable itinerary report, JSON export, and jsPDF generator view. */
 import { jsPDF } from 'jspdf';
 import { Download, FileJson, FileText, Printer } from 'lucide-react';
 import {
