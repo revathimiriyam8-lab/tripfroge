@@ -639,3 +639,4 @@ export function LandingPageView({
 // LandingPageView: primary logic & state handlers [part 2/5]
 // LandingPageView: edge cases, helpers & integration [part 3/5]
 // LandingPageView: UI bindings & interactions [part 4/5]
+// LandingPageView: advanced features & exports [part 5/5]
