@@ -651,3 +651,4 @@ export function TripBuilderView({
 // TripBuilderView: primary logic & state handlers [part 2/5]
 // TripBuilderView: edge cases, helpers & integration [part 3/5]
 // TripBuilderView: UI bindings & interactions [part 4/5]
+// TripBuilderView: advanced features & exports [part 5/5]
