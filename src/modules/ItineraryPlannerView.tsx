@@ -645,3 +645,4 @@ export function ItineraryPlannerView({
     </div>
   );
 }
+// ItineraryPlannerView: primary logic & state handlers [part 2/5]
