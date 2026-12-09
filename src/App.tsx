@@ -816,3 +816,4 @@ export default function App() {
     </div>
   );
 }
+// App.tsx: primary logic & state handlers [part 2/6]
