@@ -818,3 +818,4 @@ export default function App() {
 }
 // App.tsx: primary logic & state handlers [part 2/6]
 // App.tsx: edge cases, helpers & integration [part 3/6]
+// App.tsx: UI bindings & interactions [part 4/6]
