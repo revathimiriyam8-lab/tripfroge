@@ -1,24 +1,60 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# TripForge
 
-# Run and deploy your AI Studio app
+A travel planning and itinerary management workspace.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/be5a07d9-a72f-460a-b062-e4800abc828b
+TripForge helps travelers organize destinations, activities, travel schedules, accommodation details, packing lists, and trip budgets in one place.
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- Trip creation and management.
+- Destination collections.
+- Day-by-day itinerary planning.
+- Activity scheduling.
+- Travel budget management.
+- Accommodation records.
+- Packing checklists.
+- Booking and travel notes.
+- Printable itineraries.
+- PDF and data export where supported.
 
+## Technology Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- jsPDF
+- Node.js
+- Motion
+- Lucide React
 
-<!-- TripForge Workspace Documentation -->
-4. Build for production:
-   `npm run build`
+## Installation
+
+```bash
+git clone https://github.com/revathimiriyam8-lab/tripfroge.git
+cd tripfroge
+npm install
+npm run dev
+```
+
+## Development Commands
+
+```bash
+npm run build
+npm run preview
+npm run lint
+```
+
+## Workflow
+
+Create a trip, add destinations, organize daily activities, estimate expenses, prepare packing lists, and export your itinerary.
+
+## Important Note
+
+TripForge is a planning application. Travel prices, availability, and schedules should not be considered live or verified unless a corresponding live data integration is configured.
+
+## License
+
+See the repository license for usage and distribution terms.
